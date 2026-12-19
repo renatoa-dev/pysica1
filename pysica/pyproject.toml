@@ -1,0 +1,9 @@
+#[project]
+name = "pysica"
+version = "0.0.1"
+authors = [
+  { name="Example Author", email="author@example.com" },
+]
+description = "teste de pacote"
+readme = "README.md"
+requires-python = ">=3.9"

@@ -1,0 +1,55 @@
+#degree_Celsius = kelvin; offset: 273.15  = °C = celsius = degC = degreeC = GRC = C
+
+
+@alias degree_Celsius = GRC
+@alias degree_Celsius = C
+
+TMPH = metric_ton/h 
+KGCM2G = technical_atmosphere; offset: 1.03323
+LPM = liters/min
+GPM = gal/min
+KW = kW
+M3PH = m**3/h
+M3PM = m**3/min
+M3H = m**3/h
+#H = h
+MMHGA = mm_Hg
+MVAR = MVA
+PC = percent
+RPM = rpm
+PPM = ppm
+PPB = ppm/1000
+adm = dimensionless = ADM
+KAMP = kA
+MWh = MW*h
+AMP = A
+KV = kV
+MICROM = 1e-6*m
+#BTU = btu
+VOLT = V
+GRF = degF
+CMHG = mmHg/10
+# GRC/H = degC/h
+STEP = dimensionless = PASSOS
+m3 = m**3 = M3
+KGCM2 = technical_atmosphere = KGFCM2 = KGCM2A
+CM = cm
+ANO = year
+DIA = day
+KG = kg
+HORA = h
+MINUTO = min
+MES = month
+LPH= = liter/h
+MMCA = centimeter_H2O*10 = MMH2O
+RAD = rad 
+HZ = Hz
+BQ = Bq
+MBQ = MBq
+MILS = s/1000
+FT3H = ft**3/h
+PSI = psi
+#PSID = psi; offset: 14.6959
+
+
+

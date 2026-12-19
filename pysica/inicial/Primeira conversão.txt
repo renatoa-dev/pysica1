@@ -1,0 +1,63 @@
+* Primeiro dataset
+
+# basico
+
+# Config A1
+CONFIG_FILE=C:\Users\Renato\dev\Dados\ConfigA1\Excel_exp_1\Config A1 mod2.xlsx
+ETO_FILE=C:\Users\Renato\dev\Dados\ConfigA1\Excel_exp_1\ETO Consulta Geral novo.xlsx
+CONFIG_MAPA=C:\Users\Renato\dev\Dados\ConfigA1\Mapa.xlsx
+	
+# SICA def
+SICA_IMPORT_ANALOGICAS=C:\Users\Renato\dev\Dados\SICA\defs\Analogicas.txt
+SICA_IMPORT_DIGITAIS=Digitais.txt
+
+# SICA dados
+SICA_IMPORT_DIR=C:\Users\Renato\dev\Dados\SICA\import
+	
+
+# Ovation
+OVATION_DIR=C:\Users\Renato\dev\Dados\Ovation
+OVATION_FILE=Subida de carga 1p26.txt
+
+# Sincronia
+SINCRONIA_DIR=C:\Users\Renato\dev\Dados\Sincronia
+SINCRONIA_DADOS_DIR=C:\Users\Renato\dev\Dados\Sincronia\Planilhas
+SINCRONIA_MAPA=C:\Users\Renato\dev\Dados\Sincronia\MapaSincronia.xlsx
+
+# Sistemas
+SISTEMAS_FILE=C:\Users\Renato\dev\Dados\Sistemas\LISTA DE SISTEMAS DE ANGRA 1.xls
+
+# Kit Térmico
+KIT_FILE = C:\Users\Renato\dev\Dados\kit Térmico\KIT Térmico LIMPO.xls
+EXTRACTIONS_FILE=
+
+
+
+
+	
+
+C:\Users\Renato\dev\Dados\Paulinho
+	Evaporação GV's.xls
+	Bombas de Condensado.xls
+	
+	
+C:\Users\Renato\dev\Dados\Arquivos SCD PR - aquisição manual\Arquivos Cadastro	
+	Equipamentos_Sala.txt
+	Edificios.txt
+	Edificio_Foto.txt
+	C:\Users\Renato\dev\Dados\Arquivos SCD PR - aquisição manual\Arquivos Edifício Foto
+	
+	
+
+C:\Users\Renato\dev\Dados\Balaio de gato
+	# Bombas FW1, FW2, HD:
+	BOMBAS.xls
+		FW1__VOLF__HEAD
+		FW2__VOLF__HEAD
+		HD2__VOLF__HEAD
+		
+	
+# SVS: pegar do manual do modelo as curvas
+
+
+
